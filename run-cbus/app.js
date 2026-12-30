@@ -24,7 +24,7 @@ function show(c){const times=['am','pm'].filter(t=>on.has(t));for(const t of on)
 const maps=c=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(c.where);
 function link(t,h){const a=el('a','',t);a.href=h;a.target='_blank';a.rel='noopener';return a}
 function row(c,o={}){const d=el('details',o.past?'past':''),s=el('summary'),t=el('span','t'+(c.time==null?' v':''));if(c.time!=null){const[a,b]=clock(c.time);t.append(a,' ',el('small','',b))}else t.textContent='Varies';
-  const m=el('span');m.append(el('b','',c.name));m.append(el('span','',[o.day?when(c):null,o.day&&off(c)&&!c.hiatus?'not running now':null,c.area||(c.where?null:'Meeting spot varies'),c.dist].filter(Boolean).join(' · ')));
+  const m=el('span');m.append(el('b','',c.name));m.append(el('span','',[o.day?when(c):null,o.day&&off(c)&&!c.hiatus?'not running now':null,c.area||(c.where?null:c.note?'Location to confirm':'Meeting spot varies'),c.dist].filter(Boolean).join(' · ')));
   const st=el('button','star');st.type='button';st.setAttribute('aria-label','Save '+c.name);st.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.500 4.400 1.100 6.300L12 17.400 6.400 20.400l1.100-6.300L3 9.700l6.200-.9z"/></svg>';
   const pr=()=>st.setAttribute('aria-pressed',fav.has(key(c)));pr();st.onclick=e=>{e.preventDefault();e.stopPropagation();const k=key(c);fav.has(k)?fav.delete(k):fav.add(k);pr();try{localStorage.setItem('runcbus-fav',JSON.stringify([...fav]))}catch(x){}};
   s.append(t,m,st);d.append(s);
