@@ -1,1 +1,11 @@
-# orangez3bra.github.io
+# Jay | Orange Zebra Analytics
+
+My portfolio site: **[orangez3bra.github.io](https://orangez3bra.github.io)**
+
+| Folder | What it is |
+|---|---|
+| [`ship-trader`](ship-trader) | A pixel-art trading game in plain JavaScript, no libraries. [Play it](https://orangez3bra.github.io/ship-trader/) |
+| [`festivals`](festivals) | Festivals around Columbus and central Ohio. [See the list](https://orangez3bra.github.io/festivals/) |
+| [`blog.json`](blog.json) | The daily notes on the home page, newest first |
+
+Contact: orangezebranalytics@gmail.com
