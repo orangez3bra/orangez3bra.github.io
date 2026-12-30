@@ -1,1 +1,17 @@
-[]
+[
+ {
+  "date": "2026-12-29",
+  "text": "Google says someone used an employee credential flaw to copy code for two Gemini 4 models over Christmas.",
+  "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+ },
+ {
+  "date": "2026-12-29",
+  "text": "Citrix’s Endpoint Management cloud got hit through a known Apache Axis flaw, and customer data and credentials went with it.",
+  "link": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/"
+ },
+ {
+  "date": "2026-12-29",
+  "text": "Federal agencies have until December 31 to patch SonicWall, Movable Type and Rocket flaws that are already under attack.",
+  "link": "https://breachnews.com/cyber-attacks/cisa-sonicwall-sma1000-movable-type-rocket-exploited-flaws/"
+ }
+]
