@@ -45,7 +45,7 @@ footer{margin-top:clamp(56px,9vw,100px);background:#14110f;color:#fff6ee;padding
 <footer><div class="w"><a href="mailto:orangezebranalytics@gmail.com">orangezebranalytics@gmail.com</a><p>Orange Zebra Analytics · <a href="https://github.com/orangez3bra">github.com/orangez3bra</a></p></div></footer>
 <script>
 // Notes live in blog.json, newest first: {"date":"2027-01-01","text":"...","link":"https://..."}
-fetch('blog.json').then(r=>r.json()).then(a=>{if(!a.length)return;const u=document.getElementById('posts');u.replaceChildren(...a.map(p=>{const l=document.createElement('li'),d=document.createElement('div'),t=document.createElement('time'),x=document.createElement('p');t.dateTime=p.date;t.textContent=new Date(p.date+'T12:00').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});x.textContent=p.text;d.append(t,x);l.append(d);if(/^https:/.test(p.link||'')){const s=document.createElement('a');s.className='go';s.href=p.link;s.textContent='Source';l.append(s)}return l}))}).catch(()=>{});
+fetch('blog.json',{cache:'no-cache'}).then(r=>r.json()).then(a=>{if(!a.length)return;const u=document.getElementById('posts');u.replaceChildren(...a.map(p=>{const l=document.createElement('li'),d=document.createElement('div'),t=document.createElement('time'),x=document.createElement('p');t.dateTime=p.date;t.textContent=new Date(p.date+'T12:00').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});x.textContent=p.text;d.append(t,x);l.append(d);if(/^https:/.test(p.link||'')){const s=document.createElement('a');s.className='go';s.href=p.link;s.textContent='Source';l.append(s)}return l}))}).catch(()=>{});
 </script>
 </body>
 </html>
